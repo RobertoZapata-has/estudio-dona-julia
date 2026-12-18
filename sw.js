@@ -1,4 +1,4 @@
-const C='dj-estudio-v1';
+const C='dj-estudio-v2';
 const FILES=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png',
 'fonts/dm-serif-display-latin-400-normal.woff2','fonts/dancing-script-latin-700-normal.woff2','fonts/nunito-sans-latin-600-normal.woff2','fonts/nunito-sans-latin-800-normal.woff2','fonts/nunito-sans-latin-900-normal.woff2',
 'img/julia-clasica.webp','img/julia-navidad.webp','img/julia-anio-nuevo.webp','img/julia-enamorados.webp','img/julia-pascuas.webp','img/julia-patria.webp','img/julia-madre.webp','img/julia-tradicion.webp',
